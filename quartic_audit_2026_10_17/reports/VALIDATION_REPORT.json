@@ -1,0 +1,933 @@
+{
+  "verify_linear_laws": {
+    "status": "PASS",
+    "original_dimension": 43,
+    "necessary_quadratic_filters": 43,
+    "verified_boolean_polynomial_identities": 3,
+    "products_per_identity": [
+      22,
+      1,
+      24
+    ],
+    "scope": "Three exact linear consequences; not a global UNSAT certificate."
+  },
+  "verify_periodic_reduction": {
+    "status": "PASS",
+    "original_dimension": 43,
+    "periodic_image_dimension": 4,
+    "periodic_coefficient_masks": [
+      "0x18c8000",
+      "0x10000000000",
+      "0x2d57a733bee",
+      "0x40000000000"
+    ],
+    "allowed_cases": [
+      {
+        "parameter_code": 2,
+        "truth_table": "0x6ca0",
+        "short_input_weight": 36,
+        "long_orbits_weight": 165,
+        "required_total_weight": 2016,
+        "short_weights_even_odd": [
+          32,
+          4
+        ],
+        "required_long_weights_even_odd": [
+          80,
+          85
+        ]
+      },
+      {
+        "parameter_code": 3,
+        "truth_table": "0x7ee8",
+        "short_input_weight": 40,
+        "long_orbits_weight": 170,
+        "required_total_weight": 2080,
+        "short_weights_even_odd": [
+          36,
+          4
+        ],
+        "required_long_weights_even_odd": [
+          85,
+          85
+        ]
+      },
+      {
+        "parameter_code": 8,
+        "truth_table": "0x8000",
+        "short_input_weight": 16,
+        "long_orbits_weight": 172,
+        "required_total_weight": 2080,
+        "short_weights_even_odd": [
+          16,
+          0
+        ],
+        "required_long_weights_even_odd": [
+          84,
+          88
+        ]
+      },
+      {
+        "parameter_code": 15,
+        "truth_table": "0x9668",
+        "short_input_weight": 28,
+        "long_orbits_weight": 171,
+        "required_total_weight": 2080,
+        "short_weights_even_odd": [
+          28,
+          0
+        ],
+        "required_long_weights_even_odd": [
+          83,
+          88
+        ]
+      }
+    ],
+    "short_input_orbits": 17,
+    "short_input_points": 76,
+    "long_input_orbits": 335,
+    "scope": "Necessary reduction, not an UNSAT result or a replacement for the global GPU search."
+  },
+  "lean": {
+    "version": "4.35.0",
+    "build": "PASS",
+    "kernel_replay": "PASS",
+    "modules": [
+      "H12Audit",
+      "H12PeriodFour",
+      "H12Descent",
+      "H12Quadratic",
+      "H12BooleanPolynomial",
+      "H12CertificateTheory",
+      "H12Refutation",
+      "H12Orbit",
+      "H12Walsh",
+      "H12Restriction",
+      "H12Weight",
+      "H12FilterBridge",
+      "H12Bits",
+      "H12TablePolynomial",
+      "H12NumericFilters",
+      "H12PlaneTables",
+      "H12Truth",
+      "H12FilterLink",
+      "H12Affine",
+      "H12Compose",
+      "H12ChartFilters",
+      "H12Fourier",
+      "H12Popcount",
+      "H12WalshTable",
+      "H12WitnessTheory",
+      "H12TerminalTheory",
+      "H12WitnessSearch",
+      "H12CertificateBridge"
+    ],
+    "printed_axioms_allowlist": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "scope": "Necessary filters, affine chart coverage, 172 substitutions, Fourier inversion and spectral equivalence, exact and modular parallel weight counters, original Walsh phase semantics, modular rejection soundness, support-based terminal coverage and explicit three-root conditional bridge. All 164288 concrete Walsh witnesses have now passed independent kernel replay, recorded separately. No unconditional global H12 Lean theorem.",
+    "sequential_replay": "PASS"
+  },
+  "lean_necessary_filters": {
+    "theorem": "H12FilterLink.bent_passes",
+    "identities_checked": 43,
+    "hypothesis": "BentAC (H12.quarticFunction c)",
+    "no_assumed_Passes": true
+  },
+  "witness_modular_optimization": {
+    "status": "EXACT_WITNESS_LOW_BIT_AUDIT",
+    "total": 164288,
+    "minimum_weight_bits_to_reject": {
+      "4": 25920,
+      "5": 90538,
+      "6": 25384,
+      "8": 18304,
+      "9": 3563,
+      "10": 579
+    },
+    "walsh_values": {
+      "-1504": 3,
+      "-928": 1,
+      "-880": 1,
+      "-800": 1,
+      "-784": 4,
+      "-736": 4,
+      "-688": 5,
+      "-608": 4,
+      "-592": 12,
+      "-544": 10,
+      "-496": 20,
+      "-464": 6,
+      "-448": 8,
+      "-416": 2,
+      "-400": 60,
+      "-368": 12,
+      "-352": 80,
+      "-320": 32,
+      "-304": 90,
+      "-272": 60,
+      "-256": 188,
+      "-224": 179,
+      "-208": 300,
+      "-176": 49,
+      "-160": 812,
+      "-128": 368,
+      "-112": 445,
+      "-80": 204,
+      "-32": 1682,
+      "-16": 946,
+      "0": 22,
+      "16": 245,
+      "32": 4875,
+      "80": 1533,
+      "96": 286,
+      "112": 578,
+      "128": 5934,
+      "160": 10030,
+      "176": 1878,
+      "192": 1074,
+      "208": 686,
+      "224": 17570,
+      "256": 4868,
+      "272": 2050,
+      "288": 36,
+      "304": 904,
+      "320": 11171,
+      "352": 11944,
+      "368": 2400,
+      "400": 1098,
+      "416": 18735,
+      "448": 3408,
+      "464": 2010,
+      "496": 610,
+      "512": 10862,
+      "544": 5734,
+      "560": 1470,
+      "592": 473,
+      "608": 9837,
+      "640": 520,
+      "656": 1214,
+      "688": 118,
+      "704": 4757,
+      "736": 1569,
+      "752": 770,
+      "784": 49,
+      "800": 3409,
+      "832": 164,
+      "848": 628,
+      "880": 16,
+      "896": 1460,
+      "928": 142,
+      "944": 356,
+      "976": 8,
+      "992": 813,
+      "1024": 4,
+      "1040": 176,
+      "1088": 579,
+      "1120": 42,
+      "1136": 82,
+      "1168": 4,
+      "1184": 301,
+      "1232": 58,
+      "1280": 190,
+      "1312": 3,
+      "1328": 44,
+      "1376": 194,
+      "1424": 50,
+      "1472": 85,
+      "1504": 8,
+      "1520": 50,
+      "1568": 104,
+      "1616": 32,
+      "1664": 82,
+      "1712": 28,
+      "1760": 65,
+      "1808": 84,
+      "1856": 258,
+      "1904": 282,
+      "1952": 376,
+      "2000": 500,
+      "2048": 640,
+      "2096": 864,
+      "2144": 1144,
+      "2192": 1092,
+      "2240": 848,
+      "2288": 732,
+      "2336": 442,
+      "2384": 332,
+      "2432": 235,
+      "2480": 148,
+      "2528": 87,
+      "2576": 40,
+      "2624": 62,
+      "2672": 14,
+      "2720": 6,
+      "2816": 9,
+      "2912": 6,
+      "3104": 2,
+      "3200": 1,
+      "3584": 1
+    },
+    "source_files": [
+      {
+        "path": "cpu_replay/full_thread0.csv",
+        "sha256": "8874a2c112af730decd5a52638fff077ce6c4ee62747b708b011206803cfecce"
+      },
+      {
+        "path": "cpu_replay/full_thread1.csv",
+        "sha256": "067952c1772a05d6b6665cfb42ca2249b2481e88f775ce4e8912a3f3bc84c0d1"
+      },
+      {
+        "path": "cpu_replay/full_thread2.csv",
+        "sha256": "8427e437ca9013de1eab270d3e5d3020f73ba7233f2b4f6e29d2f9379727a47f"
+      },
+      {
+        "path": "cpu_replay/full_thread3.csv",
+        "sha256": "4773abcda834425802a534b9c396c4c9d953a43325b98596abc22bce56026af7"
+      },
+      {
+        "path": "cpu_replay/full_thread4.csv",
+        "sha256": "9e47d46dc66356ceb5ea49dd593adc95e0117bf84cfac3a553c88ccc3bad7b32"
+      },
+      {
+        "path": "cpu_replay/full_thread5.csv",
+        "sha256": "26eaf86a4a231bfe4e56773911cdc5fa9ba148ca02b3df72efd863ae09c5e2b7"
+      },
+      {
+        "path": "cpu_replay/full_thread6.csv",
+        "sha256": "5750cf0eb8a0e270448497985706921f88f04949565cf16948b23412386a9707"
+      },
+      {
+        "path": "cpu_replay/full_thread7.csv",
+        "sha256": "020ab34fa908fa5cf646d4360bebb9ae836c6d1b133ca877d8c5d7409e6711af"
+      }
+    ],
+    "scope": "Optimization guidance. These modular witness checks are not yet implemented in Lean."
+  },
+  "lean_affine_coverage": {
+    "theorem": "H12ChartFilters.bent_root",
+    "cpu_map_theorem": "H12Affine.covers_bent_cpu",
+    "parameter_variables": 36,
+    "bent_cases_covered": [
+      2,
+      3,
+      8
+    ],
+    "exact_substitutions": 172
+  },
+  "affine_data_provenance": {
+    "status": "PASS_LEAN_AFFINE_AND_ROOT_DATA_MATCH_MODEL",
+    "charts": 4,
+    "chart_variables": 36,
+    "coordinate_reconstruction_identities": 172,
+    "transformed_filters": 172,
+    "sha256": {
+      "cpu_replay/model.json": "5b2b7746648c7ee83815e7fcb863f6507f21f1c00dd00c64e6cf0577b804b529",
+      "lean/H12Affine.lean": "e0e4528e3bd133340f4052a3b691b41c2641ea3648328b9d5c229924fa26442a",
+      "lean/H12ChartFilters.lean": "902793491eb6a92df6816c00b4f4db77db525741866b5b93b40c779375c4df28"
+    },
+    "scope": "Data/provenance comparison. Lean proofs and kernel replay are recorded separately."
+  },
+  "global_H12": {
+    "status": "AUDITED_GLOBAL_COMPUTATIONAL_RESULT",
+    "dimension": 43,
+    "searched": 8796093022208,
+    "quadratic_survivors": 949760,
+    "w0_survivors": 15779,
+    "bent": 0,
+    "gpu_locally_repeated": false
+  },
+  "FULL_AUDIT": {
+    "status": "PASS_FULL_NECESSARY_CHARTS",
+    "coverage": "Four disjoint necessary affine charts, not a direct 2^43 enumeration.",
+    "tested": 274877906944,
+    "quadratic_survivors": 164288,
+    "all_rejection_witnesses_independently_verified": 164288,
+    "w0_survivors": 3308,
+    "bent": 0,
+    "per_chart": [
+      {
+        "quadratic": 46912,
+        "w0": 1980
+      },
+      {
+        "quadratic": 46400,
+        "w0": 492
+      },
+      {
+        "quadratic": 70976,
+        "w0": 836
+      },
+      {
+        "quadratic": 0,
+        "w0": 0
+      }
+    ],
+    "run_elapsed_ms_reported": 23188,
+    "audit_seconds": 10.002,
+    "logical_scope": "Global exclusion additionally uses the proved four-case reduction and the three certified necessary linear laws.",
+    "lean_global_nonexistence_formalized": false,
+    "files": [
+      {
+        "name": "full.log",
+        "sha256": "6937d58a2d822d317f779d7862d4504730d93203620829706ec22b51559bdd66"
+      },
+      {
+        "name": "full_thread0.csv",
+        "sha256": "8874a2c112af730decd5a52638fff077ce6c4ee62747b708b011206803cfecce"
+      },
+      {
+        "name": "full_thread1.csv",
+        "sha256": "067952c1772a05d6b6665cfb42ca2249b2481e88f775ce4e8912a3f3bc84c0d1"
+      },
+      {
+        "name": "full_thread2.csv",
+        "sha256": "8427e437ca9013de1eab270d3e5d3020f73ba7233f2b4f6e29d2f9379727a47f"
+      },
+      {
+        "name": "full_thread3.csv",
+        "sha256": "4773abcda834425802a534b9c396c4c9d953a43325b98596abc22bce56026af7"
+      },
+      {
+        "name": "full_thread4.csv",
+        "sha256": "9e47d46dc66356ceb5ea49dd593adc95e0117bf84cfac3a553c88ccc3bad7b32"
+      },
+      {
+        "name": "full_thread5.csv",
+        "sha256": "26eaf86a4a231bfe4e56773911cdc5fa9ba148ca02b3df72efd863ae09c5e2b7"
+      },
+      {
+        "name": "full_thread6.csv",
+        "sha256": "5750cf0eb8a0e270448497985706921f88f04949565cf16948b23412386a9707"
+      },
+      {
+        "name": "full_thread7.csv",
+        "sha256": "020ab34fa908fa5cf646d4360bebb9ae836c6d1b133ca877d8c5d7409e6711af"
+      }
+    ]
+  },
+  "FULL_PORTABLE_AUDIT": {
+    "status": "PASS_FULL_NECESSARY_CHARTS",
+    "coverage": "Four disjoint necessary affine charts, not a direct 2^43 enumeration.",
+    "tested": 274877906944,
+    "quadratic_survivors": 164288,
+    "all_rejection_witnesses_independently_verified": 164288,
+    "w0_survivors": 3308,
+    "bent": 0,
+    "per_chart": [
+      {
+        "quadratic": 46912,
+        "w0": 1980
+      },
+      {
+        "quadratic": 46400,
+        "w0": 492
+      },
+      {
+        "quadratic": 70976,
+        "w0": 836
+      },
+      {
+        "quadratic": 0,
+        "w0": 0
+      }
+    ],
+    "run_elapsed_ms_reported": 51938,
+    "audit_seconds": 8.905,
+    "logical_scope": "Global exclusion additionally uses the proved four-case reduction and the three certified necessary linear laws.",
+    "lean_global_nonexistence_formalized": false,
+    "files": [
+      {
+        "name": "full_portable.log",
+        "sha256": "c208c892d3c5e0a6c051789798e155e99cc4508eb4f33fe51c15877289b92534"
+      },
+      {
+        "name": "full_portable_thread0.csv",
+        "sha256": "f856dee6f75c50e8e54c723a9314a7f9bc9b9a542227e886eda5fd737d969206"
+      },
+      {
+        "name": "full_portable_thread1.csv",
+        "sha256": "108469e48e148699f729a18e55da9c0de26ef464402e16d1369dcf7311854bfa"
+      },
+      {
+        "name": "full_portable_thread2.csv",
+        "sha256": "dbd7a42c13f3b347e75f2d77870412be72e007be7cc375566ed9ac8f5da9bb06"
+      },
+      {
+        "name": "full_portable_thread3.csv",
+        "sha256": "a85ba864fdf77377438dc80b00c34844c8956cc67ed217879215686c677e1283"
+      }
+    ]
+  },
+  "SYMBOLIC_CERTIFICATE_AUDIT": {
+    "status": "PASS_COMPLETE_SYMBOLIC_COVER_AND_WALSH_REJECTIONS",
+    "original_dimension": 43,
+    "necessary_chart_dimensions": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "symbolic_cover_stats": {
+      "nodes": 67658,
+      "linear_steps": 282418,
+      "empty_leaves": 27178,
+      "solution_leaves": 6653
+    },
+    "all_quad_zeros_covered": 164288,
+    "every_leaf_function_has_original_ANF_walsh_rejection": true,
+    "no_chart_domain_enumeration_used_by_checker": true,
+    "seconds": 90.555,
+    "certificate_sha256": "2f6790b88bd8003c81c305057f1a7d86b2073a698d167038822b15a714fc7633",
+    "checker_sha256": "e2f660d1ea8960e1e63b5ba2e24f4fc39be86d2c89781f472fbac4fdfc391b88",
+    "model_checker_sha256": "1aa340dc68087377965ba0bc144874c441e11fd5239ba59c3941d896e1a71241",
+    "initial_linear_and_periodic_certificates_rechecked": true,
+    "scope": "Complete finite certificate conditional on the separately checked necessary chart reductions. This Python checker is not itself a Lean proof."
+  },
+  "ADVERSARIAL_MUTATION_TESTS": {
+    "status": "PASS_ALL_DELIBERATE_CORRUPTIONS_REJECTED",
+    "tests": [
+      {
+        "test": "wrong_chart_mask",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.387
+      },
+      {
+        "test": "missing_periodic_case",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.351
+      },
+      {
+        "test": "false_transformed_constant",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.498
+      },
+      {
+        "test": "embedded_header_changed",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.563
+      },
+      {
+        "test": "linear_witness_removed",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.33
+      },
+      {
+        "test": "basis_not_rotation_orbit",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.152
+      },
+      {
+        "test": "false_solution_leaf",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.821
+      },
+      {
+        "test": "cyclic_certificate",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 0.783
+      },
+      {
+        "test": "wrong_walsh_witnesses",
+        "status": "CORRUPTION_REJECTED",
+        "seconds": 1.878
+      }
+    ],
+    "scope": "Mutation tests strengthen implementation validation; they do not replace a Lean soundness proof."
+  },
+  "minimal_package_isolated_test": [
+    {
+      "script": "verify_manifest.py",
+      "exit_code": 0,
+      "stdout": "PASS: 18 preserved files; hashes verify integrity only.\n",
+      "stderr": ""
+    },
+    {
+      "script": "verify_linear_laws.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"original_dimension\": 43,\n  \"necessary_quadratic_filters\": 43,\n  \"verified_boolean_polynomial_identities\": 3,\n  \"products_per_identity\": [\n    22,\n    1,\n    24\n  ],\n  \"scope\": \"Three exact linear consequences; not a global UNSAT certificate.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "verify_periodic_reduction.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"original_dimension\": 43,\n  \"periodic_image_dimension\": 4,\n  \"periodic_coefficient_masks\": [\n    \"0x18c8000\",\n    \"0x10000000000\",\n    \"0x2d57a733bee\",\n    \"0x40000000000\"\n  ],\n  \"allowed_cases\": [\n    {\n      \"parameter_code\": 2,\n      \"truth_table\": \"0x6ca0\",\n      \"short_input_weight\": 36,\n      \"long_orbits_weight\": 165,\n      \"required_total_weight\": 2016,\n      \"short_weights_even_odd\": [\n        32,\n        4\n      ],\n      \"required_long_weights_even_odd\": [\n        80,\n        85\n      ]\n    },\n    {\n      \"parameter_code\": 3,\n      \"truth_table\": \"0x7ee8\",\n      \"short_input_weight\": 40,\n      \"long_orbits_weight\": 170,\n      \"required_total_weight\": 2080,\n      \"short_weights_even_odd\": [\n        36,\n        4\n      ],\n      \"required_long_weights_even_odd\": [\n        85,\n        85\n      ]\n    },\n    {\n      \"parameter_code\": 8,\n      \"truth_table\": \"0x8000\",\n      \"short_input_weight\": 16,\n      \"long_orbits_weight\": 172,\n      \"required_total_weight\": 2080,\n      \"short_weights_even_odd\": [\n        16,\n        0\n      ],\n      \"required_long_weights_even_odd\": [\n        84,\n        88\n      ]\n    },\n    {\n      \"parameter_code\": 15,\n      \"truth_table\": \"0x9668\",\n      \"short_input_weight\": 28,\n      \"long_orbits_weight\": 171,\n      \"required_total_weight\": 2080,\n      \"short_weights_even_odd\": [\n        28,\n        0\n      ],\n      \"required_long_weights_even_odd\": [\n        83,\n        88\n      ]\n    }\n  ],\n  \"short_input_orbits\": 17,\n  \"short_input_points\": 76,\n  \"long_input_orbits\": 335,\n  \"scope\": \"Necessary reduction, not an UNSAT result or a replacement for the global GPU search.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "cpu_replay/verify_certificate.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS_COMPLETE_SYMBOLIC_COVER_AND_WALSH_REJECTIONS\",\n  \"original_dimension\": 43,\n  \"necessary_chart_dimensions\": [\n    36,\n    36,\n    36,\n    36\n  ],\n  \"symbolic_cover_stats\": {\n    \"nodes\": 67658,\n    \"linear_steps\": 282418,\n    \"empty_leaves\": 27178,\n    \"solution_leaves\": 6653\n  },\n  \"all_quad_zeros_covered\": 164288,\n  \"every_leaf_function_has_original_ANF_walsh_rejection\": true,\n  \"no_chart_domain_enumeration_used_by_checker\": true,\n  \"seconds\": 90.555,\n  \"certificate_sha256\": \"2f6790b88bd8003c81c305057f1a7d86b2073a698d167038822b15a714fc7633\",\n  \"checker_sha256\": \"e2f660d1ea8960e1e63b5ba2e24f4fc39be86d2c89781f472fbac4fdfc391b88\",\n  \"model_checker_sha256\": \"1aa340dc68087377965ba0bc144874c441e11fd5239ba59c3941d896e1a71241\",\n  \"initial_linear_and_periodic_certificates_rechecked\": true,\n  \"scope\": \"Complete finite certificate conditional on the separately checked necessary chart reductions. This Python checker is not itself a Lean proof.\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "minimal_package_repack": {
+    "sha256": "8617f7fea556f977533cd8f588be3c2ab1b52180f41905651e2bdcfd925b161d",
+    "all_payload_hashes_verified": true,
+    "same_payload_manifest_as_isolated_pass": false,
+    "same_executable_and_certificate_payload_as_isolated_pass": true,
+    "documentation_changes_since_isolated_pass": [
+      "MATHEMATICAL_EXPLANATION.md"
+    ]
+  },
+  "lean_walsh_equivalence": {
+    "theorem": "H12Fourier.bent_iff_flat",
+    "status": "PROVED"
+  },
+  "lean_fast_weight": {
+    "exact": "H12Popcount.fastWeight_sound",
+    "modular": "H12Popcount.fastWeightMod_sound",
+    "walsh_semantics": "H12WalshTable.walsh_as_weight",
+    "rejection": "H12WalshTable.rejectsMod_sound"
+  },
+  "lean_terminal_bridge": {
+    "theorem": "H12CertificateBridge.terminalCheck_sound",
+    "final_conditional": "H12CertificateBridge.no_bent_of_three_refutations",
+    "concrete_global_tree_instantiated": false
+  },
+  "concrete_witness_kernel_progress": {
+    "status": "PASS_ALL_WALSH_REJECTIONS_KERNEL_CHECKED",
+    "witnesses": 164288,
+    "dependency_sha256": "87ce3737f902653cd267c75e061280228ba8e12a2932a385eff3d39230640c29",
+    "dependencies": {
+      "H12WitnessTheory": "c16371634479626479a4662ea01021f4d370c44d74771e5fac965b89c959d1ab",
+      "H12WalshTable": "4ccd462afba3d1b6e1cb7ea0c8b059f8f80e30d0c5f1a5d9fbbf7ce470b60e03",
+      "H12Popcount": "2ee4dd8eb136dd09009bf305187d3bbaf1fc89abeb731307f2dc6d731602f6fc",
+      "H12Bits": "1118f1577c0597f2963699b6ae39ebe5264e1e40468efa74b765f1af63f359ca",
+      "H12Weight": "d0493891b5a7a2f4096133842076619b8f6ed21808bdbcfa1629ba05e3d6aba6",
+      "H12BooleanPolynomial": "58585886557995ff4a22cc7c451955248b17c4513faa3c43ce512715f4e09ed3",
+      "H12Descent": "474404a10202517af186a206cbe6e96d0945e945046adf64e8b707a651b22667",
+      "H12FilterLink": "7edcf88d8f7e3ce3d64ec1db87a8b12cc56288c466c345cfeffed09f43f638fa",
+      "H12NumericFilters": "4b389d8e090eaae65482d205d08d2a03ae98fea6180eff57d7b5c87dc74a23f1",
+      "H12TablePolynomial": "267e35bea10aaefd6a4f712f3fb4beca70444d6cdf30218a068fcbfbde466199",
+      "H12Quadratic": "e9ee6accde671bfdcfac983ae4b4091cdb4b0092054ddf35cef22c9f95194e2d",
+      "H12PeriodFour": "d2fcfd4392478b5ce5a4b781a0d9c27dbbfcb54b7fbdee1a6c490a04d823a84e",
+      "H12CertificateTheory": "5157279bc8df9cc91b1264a8b9bcc571bf50a3708e5b30f08c0282b06b8d65cb",
+      "H12Truth": "04b5ed32fb7a9f67e20f91a1afe018583824f40df62b789038ed5cfc4c6016c5",
+      "H12PlaneTables": "65237e5e10969180184e082e8132a36be77e249944e30a3338f9c120a3455aa0",
+      "H12Orbit": "d26567bb8bfff7627414fd0d27e7c68e4bb0e6e807b466c9fcd1750dad84edcb",
+      "H12FilterBridge": "8cea7994c937b4465a23ab5165fb2eb3cbecef61c6b7dd52fbd5792d13044fc8",
+      "H12Restriction": "3d4024babb309ef3b0bf81727dba0d788738aa0b693ecf492db92a5c1abe1d07",
+      "H12Walsh": "7100af195a6e9bd15fc8d3f84bdb760b971b84cb81eb6a5212b0855aeb64955f"
+    },
+    "results": [
+      {
+        "module": "H12WitnessData000",
+        "source_sha256": "06c1c1db15a2d5b8bb0d8e626eb2d77567d8921ee092165df79e0f0cf9f85878",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 384.299
+      },
+      {
+        "module": "H12WitnessData001",
+        "source_sha256": "da8db77769a60e726db62694d3089076b9a1be1243b70ff748d453fa05409156",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 468.425
+      },
+      {
+        "module": "H12WitnessData002",
+        "source_sha256": "d0dcdf0395efc815da4678df20285495b40e855e2257447fb32783b634573858",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 597.653
+      },
+      {
+        "module": "H12WitnessData003",
+        "source_sha256": "5d585e71b3afdc15e027ee6b8c8e356fc29182ff189857609852093c1889bc41",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 529.689
+      },
+      {
+        "module": "H12WitnessData004",
+        "source_sha256": "069848096cdb44340bef4d24a5020a9fa0702b52ed5eb2a9b303517302e741b9",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 777.656
+      },
+      {
+        "module": "H12WitnessData005",
+        "source_sha256": "dc4b7817d9b0863ee5ed3f03de0ffa9c62d8e7af55ebd938d1dad360078be82e",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 511.024
+      },
+      {
+        "module": "H12WitnessData006",
+        "source_sha256": "ae65375eb64d34c6f78270a480ee81ca9ef903aebcce8dfaa9aab6f201a7b05e",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 232.629
+      },
+      {
+        "module": "H12WitnessData007",
+        "source_sha256": "1007f4eb8812e0a5acb976f1a7f0b96dbb2f1a7fedc87c5cc413c51780a79335",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 223.706
+      },
+      {
+        "module": "H12WitnessData008",
+        "source_sha256": "c288e421c398b9e11799653c13b9590aa88ee6260ebdd9721062f90dfbf708c7",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 230.586
+      },
+      {
+        "module": "H12WitnessData009",
+        "source_sha256": "ae8ae12e058ceb4a9eac35d0405fce6a1751929ceb9a9775ffe4675e076b1c58",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 377.517
+      },
+      {
+        "module": "H12WitnessData010",
+        "source_sha256": "611199238b73482f338db7b3f17627eefea7922ee1e82bbc623f7bb5e2c02e04",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 435.603
+      },
+      {
+        "module": "H12WitnessData011",
+        "source_sha256": "b32067bc8cea40adfdd3d965d4ae10823d55f3fb5b5e7d7771a6a5b8c3a719c0",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 365.96
+      },
+      {
+        "module": "H12WitnessData012",
+        "source_sha256": "76eb6469a9e5b6883b8cb00225134bdf63722392c250972bc65dd97b0a397f16",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 934.132
+      },
+      {
+        "module": "H12WitnessData013",
+        "source_sha256": "daa9462d3a918b62d3cd5648263304ba389009f572a38253a575ccea6843ecba",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 304.703
+      },
+      {
+        "module": "H12WitnessData014",
+        "source_sha256": "ac2004783ee90928c2eda32757edda00178bdcd6c04c74fbab0be136ff4a03a9",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 959.093
+      },
+      {
+        "module": "H12WitnessData015",
+        "source_sha256": "41da2b80879a0d8808e79f84a4b9045aa77f0deb1f373069567575caf4f649e6",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 1441.532
+      },
+      {
+        "module": "H12WitnessData016",
+        "source_sha256": "b3c4e247f673d04e8ecf437e9a59cba8b8eb4dfcbbec76ad10598cd6b4c01cf0",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 218.01
+      },
+      {
+        "module": "H12WitnessData017",
+        "source_sha256": "ee4c4dab2e17b67b8a3188bc44b891c43d35812d8e473731b078913a8a2f1cd8",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 261.459
+      },
+      {
+        "module": "H12WitnessData018",
+        "source_sha256": "97da04f7d36246ab5d0c2902857434e9dc1f704ab9519863f65f3e68233155ea",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 205.183
+      },
+      {
+        "module": "H12WitnessData019",
+        "source_sha256": "ed02315c723eb49a8488d31f19f1f4b7153996593261b6746b39b23186de6d20",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 204.79
+      },
+      {
+        "module": "H12WitnessData020",
+        "source_sha256": "3a9aa40807d2f0935241bb55a76c7aceeff329ef7aba4dee823e665f203d250e",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 201.284
+      },
+      {
+        "module": "H12WitnessData021",
+        "source_sha256": "392ab90a7d9e721f28808399f187b5e4a27569682af1de04711e439bc970a91e",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 200.383
+      },
+      {
+        "module": "H12WitnessData022",
+        "source_sha256": "2179338433837254cdeb8cd7fd22c238b329437143e59147fc22abe8290934ca",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 198.008
+      },
+      {
+        "module": "H12WitnessData023",
+        "source_sha256": "e14f1ae32fc5a1b032ea36c9fa4c4b758edd05268de8e9f2a0abfe50e868b5a7",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 198.361
+      },
+      {
+        "module": "H12WitnessData024",
+        "source_sha256": "30fdfd3f2f156cb3bceeabbc5cb24141671eddd3935b6dce732e022d9bc121f6",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 202.995
+      },
+      {
+        "module": "H12WitnessData025",
+        "source_sha256": "16948ef8dae85211ae55ae62847cbc3e310a5d5e4624a56a393711c258b793ad",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 200.823
+      },
+      {
+        "module": "H12WitnessData026",
+        "source_sha256": "0fca0134db2a7ae1b91b0404dd1ebb511d6270bc4076892a34f76cd217978aac",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 211.143
+      },
+      {
+        "module": "H12WitnessData027",
+        "source_sha256": "7f0f7c1035a48f2048ebf921b64e84fe967f48705841c88f8f3f054b93ef1e70",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 206.243
+      },
+      {
+        "module": "H12WitnessData028",
+        "source_sha256": "9bc1330907716f24192470a0a4d806b66b5b310b0b820b3d546714751c17fa51",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 199.462
+      },
+      {
+        "module": "H12WitnessData029",
+        "source_sha256": "1d17a0f6c40123e77bf2cc3921e8f5a96304ce5c5e9a79350c5287dc2a0846fc",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 199.557
+      },
+      {
+        "module": "H12WitnessData030",
+        "source_sha256": "1bfa68927ba246098fceb1bb70d7dedd74a23a640f91930a2cd000896084d5a7",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 200.787
+      },
+      {
+        "module": "H12WitnessData031",
+        "source_sha256": "a31d64c7a3837c856a97ee310a3d0f861442798f409a8d5e3c3c5f17abf1fde9",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 203.368
+      },
+      {
+        "module": "H12WitnessData032",
+        "source_sha256": "b36a95560cfb748437c48eb8f68f96743ff5b62068e510faa68cbc96fc7790cc",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 199.821
+      },
+      {
+        "module": "H12WitnessData033",
+        "source_sha256": "944284496511ed63b25e69832595db98b279a002742e277d32ee534740d739f5",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 203.655
+      },
+      {
+        "module": "H12WitnessData034",
+        "source_sha256": "dd747b1a97870b1798a3168db9578681ff51f0fe96d99a7f75d04810cf851052",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 202.619
+      },
+      {
+        "module": "H12WitnessData035",
+        "source_sha256": "b5e0cb193fff253881b8148413124ad6aea725d1f671ff0eabf22bf7be978ebb",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 199.886
+      },
+      {
+        "module": "H12WitnessData036",
+        "source_sha256": "a304229fb017eb4e1da3dd138f72eae53fa63a0cd8502f796f0a2df479c30ba9",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 199.814
+      },
+      {
+        "module": "H12WitnessData037",
+        "source_sha256": "0db37e74ab4b4b5233da3ed7a181c6c5558f33005e2af7ba667ac596be16b05f",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 201.742
+      },
+      {
+        "module": "H12WitnessData038",
+        "source_sha256": "0835525ab1e03d283b1794a8cbf9f700ec9b8f68b015e4789cf8ca6ce1f1510b",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 203.214
+      },
+      {
+        "module": "H12WitnessData039",
+        "source_sha256": "85c08b830470119d6e3230c6313ea0ca474ed0df15a4bb9ac665c4c0f34b6836",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 202.856
+      },
+      {
+        "module": "H12WitnessData040",
+        "source_sha256": "767f6719b98cd83d2e8d42886a1b27e7cb3d2336370f88dba88332c567bfc813",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 29.605
+      },
+      {
+        "module": "H12Witnesses",
+        "source_sha256": "613bc8cb99348858663fe320538e32ff0ec6fe9354456ca56155661b85af864a",
+        "build_exit_code": 0,
+        "kernel_exit_code": 0,
+        "seconds": 9.347
+      }
+    ],
+    "scope": "Concrete Walsh rejections only. Global algebraic tree coverage is a separate obligation."
+  },
+  "modular_witness_pilot": {
+    "exit_code": 0,
+    "seconds": 7.2302800999896135,
+    "witnesses": 128,
+    "widths": {
+      "4": 22,
+      "8": 15,
+      "5": 64,
+      "6": 23,
+      "9": 4
+    }
+  },
+  "bibliographic_reviews": [
+    "KHOLOSHA_PAL_REVIEW.md",
+    "ZHANG_APPENDIX_REVIEW.md"
+  ],
+  "timestamp_utc": "2026-10-18T19:47:39.657572+00:00",
+  "lean_checkpoint_coverage": "LEAN_CHECKPOINT_COVERAGE.json",
+  "largest_verified_connected_subtree_nodes": 21,
+  "global_lean_theorem_complete": false
+}

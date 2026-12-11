@@ -1,0 +1,29 @@
+name: Run H16 Step 33B B0_00 Fast z=0xFF-Only Sweep of ALL 39 Remaining Non-Zero Eta-States
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/run_h16_step33_b000_all44_40vcpu.yml'
+
+jobs:
+  step33b-b000-ff-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        etas:
+          - "2,3,4,5,6,7,8,9,10,11"
+          - "12,13,18,19,26,27,30,31,32,33"
+          - "34,35,38,39,40,41,42,44,45,46"
+          - "47,48,49,52,53,56,57,60,61"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install python-sat and numpy
+        run: pip install python-sat numpy
+      - name: Run Step 33B Fast z=0xFF-Only Closure (etas=${{ matrix.etas }})
+        run: python3 research_updates/2026_11_17_h16_c99_carbon_hard/SOLVE_STEP32B_B000_COSET_BALANCE_SHARDED.py --etas ${{ matrix.etas }} --ff_only

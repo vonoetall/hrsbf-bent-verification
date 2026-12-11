@@ -1,0 +1,31 @@
+{
+  "status": "PASS_ROUND2_DELIVERY_INTEGRITY",
+  "packages": [
+    {
+      "name": "H12_SEGUNDA_RODADA_ANALISE_ADVERSARIAL.zip",
+      "bytes": 53024863,
+      "sha256": "d7a12d95d729327758632949667297fc0d8e3cf0d6717b35e7adf3be723460dc",
+      "complete_formal_archive_included": true
+    },
+    {
+      "name": "H12_SEGUNDA_RODADA_COMPACTO.zip",
+      "bytes": 3791606,
+      "sha256": "51ba9907aac8b454075f6ae5db97e6f47e0328af91bfd526718b97e708e1d8a2",
+      "complete_formal_archive_included": false
+    }
+  ],
+  "responded_review_items": 25,
+  "article_pdf_pages": 14,
+  "springer_layout_pdf_pages": 15,
+  "abstract_words": 169,
+  "mathematical_sources_changed": false,
+  "lean_rebuilt": false,
+  "journal_submitted": false,
+  "figshare_published_or_updated": false,
+  "not_all_submission_requirements_complete": true,
+  "pending": [
+    "final author contributions/approval",
+    "public persistent H12 DOI",
+    "DCC portal size limit/conversion"
+  ]
+}

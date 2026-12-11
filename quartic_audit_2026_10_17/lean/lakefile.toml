@@ -1,0 +1,135 @@
+name = "H12Audit"
+version = "0.1.0"
+defaultTargets = ["H12Audit"]
+
+[[lean_lib]]
+name = "H12Audit"
+roots = ["H12Audit", "H12PeriodFour", "H12Descent", "H12Quadratic", "H12BooleanPolynomial", "H12CertificateTheory", "H12Refutation", "H12Orbit", "H12Walsh", "H12Restriction", "H12Weight", "H12FilterBridge", "H12Bits", "H12TablePolynomial", "H12NumericFilters", "H12PlaneTables", "H12Truth", "H12FilterLink", "H12Affine", "H12Compose", "H12ChartFilters", "H12Fourier", "H12Popcount", "H12WalshTable", "H12WitnessTheory", "H12TerminalTheory", "H12WitnessSearch", "H12CertificateBridge"]
+
+
+
+
+
+[[lean_lib]]
+name = "H12WitnessCertificate"
+roots = ["H12WitnessData000", "H12WitnessData001", "H12WitnessData002", "H12WitnessData003", "H12WitnessData004", "H12WitnessData005", "H12WitnessData006", "H12WitnessData007", "H12WitnessData008", "H12WitnessData009", "H12WitnessData010", "H12WitnessData011", "H12WitnessData012", "H12WitnessData013", "H12WitnessData014", "H12WitnessData015", "H12WitnessData016", "H12WitnessData017", "H12WitnessData018", "H12WitnessData019", "H12WitnessData020", "H12WitnessData021", "H12WitnessData022", "H12WitnessData023", "H12WitnessData024", "H12WitnessData025", "H12WitnessData026", "H12WitnessData027", "H12WitnessData028", "H12WitnessData029", "H12WitnessData030", "H12WitnessData031", "H12WitnessData032", "H12WitnessData033", "H12WitnessData034", "H12WitnessData035", "H12WitnessData036", "H12WitnessData037", "H12WitnessData038", "H12WitnessData039", "H12WitnessData040", "H12Witnesses"]
+
+[[lean_lib]]
+name = "H12PackedCertificate"
+roots = ["H12PackedPolynomial"]
+
+[[lean_lib]]
+name = "H12PackedPilotCertificate"
+roots = ["H12PackedPilotData000", "H12PackedPilotData001", "H12PackedPilotData002", "H12PackedPilotData003", "H12PackedPilotData004", "H12PackedPilot"]
+
+[[lean_lib]]
+name = "H12PackedTerminalCertificate"
+roots = ["H12PackedTerminal", "H12WitnessIndex", "H12PackedRoots"]
+
+[[lean_lib]]
+name = "H12ConcreteLeaf12Certificate"
+roots = ["H12ConcreteLeaf12"]
+
+[[lean_lib]]
+name = "H12PackedOptimization"
+roots = ["H12PackedSparse", "H12PackedChecker"]
+
+[[lean_lib]]
+name = "H12MixedPilotCertificate"
+roots = ["H12MixedPilotData000", "H12MixedPilotData001", "H12MixedPilotData002", "H12MixedPilotData003", "H12MixedPilotData004", "H12MixedPilotData005", "H12MixedPilot"]
+
+[[lean_lib]]
+name = "H12MixedWideCertificate"
+roots = ["H12MixedWideData000", "H12MixedWideData001", "H12MixedWideData002", "H12MixedWideData003", "H12MixedWideData004", "H12MixedWideData005", "H12MixedWideData006", "H12MixedWideData007", "H12MixedWideData008", "H12MixedWideData009", "H12MixedWideData010", "H12MixedWideData011", "H12MixedWideData012", "H12MixedWideData013", "H12MixedWideData014", "H12MixedWideData015", "H12MixedWideData016", "H12MixedWideData017", "H12MixedWide"]
+
+[[lean_lib]]
+name = "H12AffineStateTheory"
+roots = ["H12AffineState"]
+
+[[lean_lib]]
+name = "H12AffinePilotCertificate"
+roots = ["H12AffinePilotData000", "H12AffinePilotData001", "H12AffinePilotData002", "H12AffinePilotData003", "H12AffinePilot"]
+
+[[lean_lib]]
+name = "H12ShortProductTheory"
+roots = ["H12PackedProductOptimization"]
+
+[[lean_lib]]
+name = "H12AffineWideCertificate"
+roots = ["H12AffineWideData000", "H12AffineWideData001", "H12AffineWideData002", "H12AffineWideData003", "H12AffineWideData004", "H12AffineWideData005", "H12AffineWideData006", "H12AffineWideData007", "H12AffineWideData008", "H12AffineWideData009", "H12AffineWideData010", "H12AffineWideData011", "H12AffineWide"]
+
+[[lean_lib]]
+name = "H12AffineRootFrameCertificate"
+roots = ["H12AffineRootFrameData000", "H12AffineRootFrameData001", "H12AffineRootFrameData002", "H12AffineRootFrameData003", "H12AffineRootFrame"]
+
+[[lean_lib]]
+name = "H12AffineCanonicalPilotCertificate"
+roots = ["H12AffineCanonicalPilotData000", "H12AffineCanonicalPilotData001", "H12AffineCanonicalPilotData002", "H12AffineCanonicalPilotData003", "H12AffineCanonicalPilotData004", "H12AffineCanonicalPilotData005", "H12AffineCanonicalPilotProof000", "H12AffineCanonicalPilotProof001", "H12AffineCanonicalPilotProof002", "H12AffineCanonicalPilot"]
+
+[[lean_lib]]
+name = "H12EmptyChartCertificate"
+roots = ["H12EmptyChartData000", "H12EmptyChartProof000", "H12EmptyChart"]
+
+[[lean_lib]]
+name = "H12RowCompositionTheory"
+roots = ["H12QuadraticCompose"]
+
+[[lean_lib]]
+name = "H12AffineRowTheory"
+roots = ["H12AffineRowState"]
+
+[[lean_lib]]
+name = "H12RowRootPilotCertificate"
+roots = ["H12RowRootPilotData000", "H12RowRootPilotData001", "H12RowRootPilotData002", "H12RowRootPilotData003", "H12RowRootPilotProof000", "H12RowRootPilot"]
+
+[[lean_lib]]
+name = "H12AffineRowScanTheory"
+roots = ["H12AffineRowScanState"]
+
+[[lean_lib]]
+name = "H12RowScanPilotCertificate"
+roots = ["H12RowScanPilotData000", "H12RowScanPilotProof000", "H12RowScanPilot"]
+
+[[lean_lib]]
+name = "H12RowScanEmptyChartCertificate"
+roots = ["H12RowScanEmptyChartData000", "H12RowScanEmptyChartProof000", "H12RowScanEmptyChart"]
+
+[[lean_lib]]
+name = "H12WitnessLabelTheory"
+roots = ["H12WitnessLabels"]
+
+[[lean_lib]]
+name = "H12LabelPilotCertificate"
+roots = ["H12LabelPilotData000", "H12LabelPilotProof000", "H12LabelPilot"]
+
+[[lean_lib]]
+name = "H12AffineEnvironmentTheory"
+roots = ["H12AffineEnvironment"]
+
+[[lean_lib]]
+name = "H12AffineFastTheory"
+roots = ["H12AffineFastState"]
+
+[[lean_lib]]
+name = "H12FastPilotCertificate"
+roots = ["H12FastPilotData000", "H12FastPilotProof000", "H12FastPilot"]
+
+[[lean_lib]]
+name = "H12WitnessIndexLabelTheory"
+roots = ["H12WitnessIndexLabels"]
+
+[[lean_lib]]
+name = "H12WitnessLabelIndexPilot"
+roots = ["H12WitnessLabelData000", "H12PartialWitnessLabelIndex"]
+
+[[lean_lib]]
+name = "H12WitnessLabelIndexCertificate"
+roots = ["H12WitnessLabelData000", "H12WitnessLabelData001", "H12WitnessLabelData002", "H12WitnessLabelData003", "H12WitnessLabelData004", "H12WitnessLabelData005", "H12WitnessLabelData006", "H12WitnessLabelData007", "H12WitnessLabelData008", "H12WitnessLabelData009", "H12WitnessLabelData010", "H12WitnessLabelData011", "H12WitnessLabelData012", "H12WitnessLabelData013", "H12WitnessLabelData014", "H12WitnessLabelData015", "H12WitnessLabelData016", "H12WitnessLabelData017", "H12WitnessLabelData018", "H12WitnessLabelData019", "H12WitnessLabelData020", "H12WitnessLabelData021", "H12WitnessLabelData022", "H12WitnessLabelData023", "H12WitnessLabelData024", "H12WitnessLabelData025", "H12WitnessLabelData026", "H12WitnessLabelData027", "H12WitnessLabelData028", "H12WitnessLabelData029", "H12WitnessLabelData030", "H12WitnessLabelData031", "H12WitnessLabelData032", "H12WitnessLabelData033", "H12WitnessLabelData034", "H12WitnessLabelData035", "H12WitnessLabelData036", "H12WitnessLabelData037", "H12WitnessLabelData038", "H12WitnessLabelData039", "H12WitnessLabelData040", "H12GlobalWitnessIndex"]
+
+[[lean_lib]]
+name = "H12IndexedPilotCertificate"
+roots = ["H12IndexedPilotData000", "H12IndexedPilotProof000", "H12IndexedPilot"]
+
+[[lean_lib]]
+name = "H12GlobalChart2VerifiedDataPrefix"
+roots = ["H12GlobalChart2Data000", "H12GlobalChart2Data001", "H12GlobalChart2Data002", "H12GlobalChart2Data003", "H12GlobalChart2Data004", "H12GlobalChart2Data005", "H12GlobalChart2Data006", "H12GlobalChart2Data007", "H12GlobalChart2Data008", "H12GlobalChart2Data009", "H12GlobalChart2Data010", "H12GlobalChart2Data011", "H12GlobalChart2Data012", "H12GlobalChart2Data013", "H12GlobalChart2Data014", "H12GlobalChart2Data015", "H12GlobalChart2Data016", "H12GlobalChart2Data017", "H12GlobalChart2Data018", "H12GlobalChart2Data019", "H12GlobalChart2Data020", "H12GlobalChart2Data021", "H12GlobalChart2Data022", "H12GlobalChart2Data023", "H12GlobalChart2Data024", "H12GlobalChart2Data025", "H12GlobalChart2Data026", "H12GlobalChart2Data027", "H12GlobalChart2Data028", "H12GlobalChart2Data029", "H12GlobalChart2Data030", "H12GlobalChart2Data031", "H12GlobalChart2Data032"]

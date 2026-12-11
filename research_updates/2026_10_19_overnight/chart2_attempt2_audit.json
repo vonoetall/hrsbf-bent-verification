@@ -1,0 +1,23 @@
+{
+  "run_id": 39173417125,
+  "attempt": 2,
+  "status": "PARTIAL_MODULE_TIMEOUT",
+  "modules_verified": 211,
+  "modules_total": 485,
+  "incomplete_module": "H12CloudChart2Data090",
+  "incomplete_phase": "build",
+  "validation": {
+    "status": "CONSISTENT_PARTIAL_REPORT",
+    "chart": 2,
+    "verified_records": 211,
+    "declared_modules": 485,
+    "logs_checked": true,
+    "scope": "Report consistency only; no independent kernel replay or global theorem."
+  },
+  "global_proof_complete": false,
+  "root_coverage": false,
+  "files_sha256": {
+    "chart2_attempt2_progress.json": "36e1910ec034206b73758fcadab66f5a0e81903e5a917d840d1ecbb5845e0eb6",
+    "chart2_attempt2_logs.zip": "e742d92274afa70dcb409ba1937e557f85687e1ee936ef18330dc3f7dd57f256"
+  }
+}

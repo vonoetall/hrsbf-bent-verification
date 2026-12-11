@@ -1,0 +1,773 @@
+{
+  "status": "PASS_SOURCE_HASHES_AND_REPLAY_LOG_COVERAGE",
+  "modules": 251,
+  "primary_modules": 28,
+  "witness_modules": 42,
+  "witnesses": 164288,
+  "module_evidence": {
+    "H12Audit": [
+      "T235_checker.log"
+    ],
+    "H12PeriodFour": [
+      "T235_checker.log"
+    ],
+    "H12Descent": [
+      "T235_checker.log"
+    ],
+    "H12Quadratic": [
+      "T235_checker.log"
+    ],
+    "H12BooleanPolynomial": [
+      "T235_checker.log"
+    ],
+    "H12CertificateTheory": [
+      "T235_checker.log"
+    ],
+    "H12Refutation": [
+      "T235_checker.log"
+    ],
+    "H12Orbit": [
+      "T235_checker.log"
+    ],
+    "H12Walsh": [
+      "T235_checker.log"
+    ],
+    "H12Restriction": [
+      "T235_checker.log"
+    ],
+    "H12Weight": [
+      "T235_checker.log"
+    ],
+    "H12FilterBridge": [
+      "T235_checker.log"
+    ],
+    "H12Bits": [
+      "T235_checker.log"
+    ],
+    "H12TablePolynomial": [
+      "T235_checker.log"
+    ],
+    "H12NumericFilters": [
+      "T235_checker.log"
+    ],
+    "H12PlaneTables": [
+      "T235_checker.log"
+    ],
+    "H12Truth": [
+      "T235_checker.log"
+    ],
+    "H12FilterLink": [
+      "T235_checker.log"
+    ],
+    "H12Affine": [
+      "T235_checker.log"
+    ],
+    "H12Compose": [
+      "T235_checker.log"
+    ],
+    "H12ChartFilters": [
+      "T235_checker.log"
+    ],
+    "H12Fourier": [
+      "T235_checker.log"
+    ],
+    "H12Popcount": [
+      "T235_checker.log"
+    ],
+    "H12WalshTable": [
+      "T235_checker.log"
+    ],
+    "H12WitnessTheory": [
+      "T235_checker.log"
+    ],
+    "H12TerminalTheory": [
+      "T235_checker.log"
+    ],
+    "H12WitnessSearch": [
+      "T235_checker.log"
+    ],
+    "H12CertificateBridge": [
+      "T235_checker.log"
+    ],
+    "H12WitnessData000": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData001": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData002": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData003": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData004": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData005": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData006": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData007": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData008": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData009": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData010": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData011": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData012": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData013": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData014": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData015": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData016": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData017": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData018": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData019": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData020": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData021": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData022": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData023": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData024": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData025": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData026": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData027": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData028": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData029": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData030": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData031": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData032": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData033": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData034": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData035": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData036": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData037": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData038": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData039": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12WitnessData040": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12Witnesses": [
+      "LEAN_WITNESS_KERNEL_AUDIT.json"
+    ],
+    "H12PackedPolynomial": [
+      "LEAN_PACKED_AUDIT.json"
+    ],
+    "H12PackedRoots": [
+      "LEAN_PACKED_ROOTS_AUDIT.json",
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12PackedPilotData000": [
+      "LEAN_PACKED_PILOT_AUDIT.json"
+    ],
+    "H12PackedPilotData001": [
+      "LEAN_PACKED_PILOT_AUDIT.json"
+    ],
+    "H12PackedPilotData002": [
+      "LEAN_PACKED_PILOT_AUDIT.json"
+    ],
+    "H12PackedPilotData003": [
+      "LEAN_PACKED_PILOT_AUDIT.json"
+    ],
+    "H12PackedPilotData004": [
+      "LEAN_PACKED_PILOT_AUDIT.json"
+    ],
+    "H12PackedPilot": [
+      "LEAN_PACKED_PILOT_AUDIT.json"
+    ],
+    "H12PackedTerminal": [
+      "LEAN_PACKED_TERMINAL_AUDIT.json",
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12WitnessIndex": [
+      "LEAN_PACKED_TERMINAL_AUDIT.json",
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12ConcreteLeaf12": [
+      "LEAN_PACKED_TERMINAL_AUDIT.json"
+    ],
+    "H12PackedSparse": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12PackedChecker": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilotData000": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilotData001": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilotData002": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilotData003": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilotData004": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilotData005": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedPilot": [
+      "LEAN_MIXED_EXTENSION_AUDIT.json"
+    ],
+    "H12MixedWideData000": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData001": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData002": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData003": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData004": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData005": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData006": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData007": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData008": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData009": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData010": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData011": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData012": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData013": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData014": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData015": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData016": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWideData017": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12MixedWide": [
+      "LEAN_MIXED_WIDE_AUDIT.json"
+    ],
+    "H12PackedProductOptimization": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffineState": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffinePilotData000": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffinePilotData001": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffinePilotData002": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffinePilotData003": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffinePilot": [
+      "LEAN_AFFINE_PILOT_AUDIT.json"
+    ],
+    "H12AffineWideData000": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData001": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData002": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData003": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData004": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData005": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData006": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData007": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData008": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData009": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData010": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWideData011": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineWide": [
+      "LEAN_AFFINE_WIDE_AUDIT.json"
+    ],
+    "H12AffineRootFrameData000": [
+      "LEAN_AFFINE_ROOT_FRAME_AUDIT.json"
+    ],
+    "H12AffineRootFrameData001": [
+      "LEAN_AFFINE_ROOT_FRAME_AUDIT.json"
+    ],
+    "H12AffineRootFrameData002": [
+      "LEAN_AFFINE_ROOT_FRAME_AUDIT.json"
+    ],
+    "H12AffineRootFrameData003": [
+      "LEAN_AFFINE_ROOT_FRAME_AUDIT.json"
+    ],
+    "H12AffineRootFrame": [
+      "LEAN_AFFINE_ROOT_FRAME_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotData000": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotData001": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotData002": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotData003": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotData004": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotData005": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotProof000": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotProof001": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilotProof002": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12AffineCanonicalPilot": [
+      "LEAN_AFFINE_CANONICAL_PILOT_AUDIT.json"
+    ],
+    "H12EmptyChartData000": [
+      "LEAN_EMPTY_CHART_AUDIT.json"
+    ],
+    "H12EmptyChartProof000": [
+      "LEAN_EMPTY_CHART_AUDIT.json"
+    ],
+    "H12EmptyChart": [
+      "LEAN_EMPTY_CHART_AUDIT.json"
+    ],
+    "H12QuadraticCompose": [
+      "LEAN_ROW_THEORY_AUDIT.json"
+    ],
+    "H12AffineRowState": [
+      "LEAN_ROW_THEORY_AUDIT.json"
+    ],
+    "H12AffineRowScanState": [
+      "LEAN_ROW_SCAN_THEORY_AUDIT.json"
+    ],
+    "H12WitnessLabels": [
+      "LEAN_WITNESS_LABEL_THEORY_AUDIT.json"
+    ],
+    "H12AffineEnvironment": [
+      "LEAN_FAST_AFFINE_THEORY_AUDIT.json"
+    ],
+    "H12AffineFastState": [
+      "LEAN_FAST_AFFINE_THEORY_AUDIT.json"
+    ],
+    "H12WitnessIndexLabels": [
+      "LEAN_WITNESS_INDEX_LABEL_THEORY_AUDIT.json"
+    ],
+    "H12RowRootPilotData000": [
+      "LEAN_ROW_ROOT_PILOT_AUDIT.json"
+    ],
+    "H12RowRootPilotData001": [
+      "LEAN_ROW_ROOT_PILOT_AUDIT.json"
+    ],
+    "H12RowRootPilotData002": [
+      "LEAN_ROW_ROOT_PILOT_AUDIT.json"
+    ],
+    "H12RowRootPilotData003": [
+      "LEAN_ROW_ROOT_PILOT_AUDIT.json"
+    ],
+    "H12RowRootPilotProof000": [
+      "LEAN_ROW_ROOT_PILOT_AUDIT.json"
+    ],
+    "H12RowRootPilot": [
+      "LEAN_ROW_ROOT_PILOT_AUDIT.json"
+    ],
+    "H12RowScanPilotData000": [
+      "H12RowScanPilot_KERNEL_AUDIT.json"
+    ],
+    "H12RowScanPilotProof000": [
+      "H12RowScanPilot_KERNEL_AUDIT.json"
+    ],
+    "H12RowScanPilot": [
+      "H12RowScanPilot_KERNEL_AUDIT.json"
+    ],
+    "H12RowScanEmptyChartData000": [
+      "H12RowScanEmptyChart_KERNEL_AUDIT.json"
+    ],
+    "H12RowScanEmptyChartProof000": [
+      "H12RowScanEmptyChart_KERNEL_AUDIT.json"
+    ],
+    "H12RowScanEmptyChart": [
+      "H12RowScanEmptyChart_KERNEL_AUDIT.json"
+    ],
+    "H12LabelPilotData000": [
+      "LEAN_LABEL_PILOT_AUDIT.json"
+    ],
+    "H12LabelPilotProof000": [
+      "LEAN_LABEL_PILOT_AUDIT.json"
+    ],
+    "H12LabelPilot": [
+      "LEAN_LABEL_PILOT_AUDIT.json"
+    ],
+    "H12FastPilotData000": [
+      "LEAN_FAST_PILOT_AUDIT.json"
+    ],
+    "H12FastPilotProof000": [
+      "LEAN_FAST_PILOT_AUDIT.json"
+    ],
+    "H12FastPilot": [
+      "LEAN_FAST_PILOT_AUDIT.json"
+    ],
+    "H12WitnessLabelData000": [
+      "LEAN_WITNESS_LABEL_INDEX_PILOT_AUDIT.json",
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12PartialWitnessLabelIndex": [
+      "LEAN_WITNESS_LABEL_INDEX_PILOT_AUDIT.json"
+    ],
+    "H12WitnessLabelData001": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData002": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData003": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData004": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData005": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData006": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData007": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData008": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData009": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData010": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData011": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData012": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData013": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData014": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData015": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData016": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData017": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData018": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData019": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData020": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData021": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData022": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData023": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData024": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData025": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData026": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData027": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData028": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData029": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData030": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData031": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData032": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData033": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData034": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData035": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData036": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData037": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData038": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData039": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12WitnessLabelData040": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12GlobalWitnessIndex": [
+      "LEAN_WITNESS_LABEL_INDEX_AUDIT.json"
+    ],
+    "H12IndexedPilotData000": [
+      "LEAN_INDEXED_PILOT_AUDIT.json"
+    ],
+    "H12IndexedPilotProof000": [
+      "LEAN_INDEXED_PILOT_AUDIT.json"
+    ],
+    "H12IndexedPilot": [
+      "LEAN_INDEXED_PILOT_AUDIT.json"
+    ],
+    "H12GlobalChart2Data000": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data001": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data002": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data003": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data004": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data005": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data006": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data007": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data008": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data009": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data010": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data011": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data012": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data013": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data014": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data015": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data016": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data017": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data018": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data019": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data020": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data021": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data022": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data023": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data024": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data025": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data026": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data027": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data028": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data029": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data030": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data031": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ],
+    "H12GlobalChart2Data032": [
+      "LEAN_VERIFIED_PREFIX_AUDIT.json"
+    ]
+  },
+  "unconditional_global_H12_theorem": false,
+  "largest_tested_connected_subtree_nodes": 21,
+  "note": "The subtree pilots overlap; do not add their node or candidate counts. Log/source audit does not replace independent kernel replay.",
+  "excluded_unfinished_libraries": [],
+  "verified_data_prefixes_without_root_coverage": {
+    "H12GlobalChart2": 33
+  }
+}

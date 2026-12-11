@@ -1,0 +1,74 @@
+================================================================================
+Lean 4.19.0 Kernel Build & Axiom Audit Log — JordanFlag (Complete Theorem 3.2)
+================================================================================
+Toolchain : leanprover/lean4:v4.19.0 (zero Mathlib, zero external dependencies)
+Date      : 2026-12-03
+Host      : GCP Compute Engine n2-standard-8 (clean Linux VM, h16-lean-final2)
+Modules   : 10 (Basic, Bentness, DimensionFormula, DicksonTransfer, F2LinAlg,
+                LeibnizBasis, DicksonHom, FrobeniusSqueeze, RSCoboundary,
+                Theorem32) + JordanFlag.lean + JordanFlag/Audit.lean
+Warnings  : 0
+Errors    : 0
+sorryAx   : 0
+ofReduceBool / native_decide : 0
+
+--------------------------------------------------------------------------------
+$ lake build
+--------------------------------------------------------------------------------
+✔ [11/13] Built JordanFlag.Theorem32
+✔ [12/13] Built JordanFlag
+Build completed successfully.
+
+--------------------------------------------------------------------------------
+$ lake env lean JordanFlag/Audit.lean
+--------------------------------------------------------------------------------
+'JordanFlag.Npow_power_of_two_eq_zero' depends on axioms: [propext, Quot.sound]
+'JordanFlag.discrete_leibniz_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.E_ab_strictly_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.jordan_unitriangular_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.equivariant_antidiagonal_zero' depends on axioms: [propext, Quot.sound]
+'JordanFlag.mm_bijective_is_bent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.jordan_unitriangular_power_of_two_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.lucas_short_orbit_even' depends on axioms: [propext, Quot.sound]
+'JordanFlag.delta_eq_count23' depends on axioms: [propext, Quot.sound]
+'JordanFlag.hilbert_identity_all_k' depends on axioms: [propext, Quot.sound]
+'JordanFlag.jordan_dim_assembly_all_k' depends on axioms: [propext, Quot.sound]
+'JordanFlag.jacobsthal_gap_all_k' depends on axioms: [propext, Quot.sound]
+'JordanFlag.jordan_exceeds_twice_fixed_slope_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.dimAJordan_table' does not depend on any axioms
+'JordanFlag.dicksonC21_swap' does not depend on any axioms
+'JordanFlag.dicksonC21_shear' does not depend on any axioms
+'JordanFlag.dicksonC20_swap' does not depend on any axioms
+'JordanFlag.dicksonC20_shear' does not depend on any axioms
+'JordanFlag.gl2Transfer_vanishes_u0' does not depend on any axioms
+'JordanFlag.gl2Transfer_vanishes_v0' does not depend on any axioms
+'JordanFlag.gl2Transfer_vanishes_uv' does not depend on any axioms
+'JordanFlag.gl2Transfer_uv2_eq_c20' does not depend on any axioms
+'JordanFlag.char2_automorphism_e1_and_diffs' does not depend on any axioms
+'JordanFlag.rank_nullity_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.cardVec_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.adjoint_im_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.cyclic_coboundary_iff' depends on axioms: [propext, Quot.sound]
+'JordanFlag.lucas_mod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.lucas_binomial_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.Npow_e0_linear_independent' depends on axioms: [propext, Quot.sound]
+'JordanFlag.leibniz_jordan_unitriangular_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.dickson_gl2_f2_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.gl2_transfer_image_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.allMinReps_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.frobenius_squeeze_alt_Im_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.evalANF3_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.lamOfANF_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.mmFunc_pair_inj' depends on axioms: [propext, Quot.sound]
+'JordanFlag.mmFunc_rot_inv_iff' depends on axioms: [propext, Quot.sound]
+'JordanFlag.rs_coboundary_iff_and_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.isJordanUnitriangular_lamOfANF_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.short_orbit_redundant_and_linear_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.quad_admissible_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JordanFlag.theorem_3_2_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+================================================================================
+AUDIT SUMMARY: 44/44 theorems verified; 10 zero-axiom, 34 standard-axiom only.
+End-to-end Theorem 3.2(1) and Theorem 3.2(2) (exact cardinality 2^dimAJordan k
+on actual Boolean functions on F_2^{2^k} for all k >= 2) verified with 0 gaps.
+================================================================================

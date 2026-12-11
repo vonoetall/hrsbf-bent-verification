@@ -1,0 +1,82 @@
+{
+  "LEIA_PRIMEIRO.md": {
+    "bytes": 2090,
+    "sha256": "989427e4ed6f63093b7dd1e3e72e11bbe123e031799e6d1f26a2565010cbe3c2"
+  },
+  "H12_quartic_preprint_v1.pdf": {
+    "bytes": 98456,
+    "sha256": "8e507e07231c4349a298eca51e1e856f09ca0138fba4bd660210f14e5594c556"
+  },
+  "H12_preprint_source.zip": {
+    "bytes": 23634,
+    "sha256": "a23754a2c949a8b29f365b3cfaebe6cde4af5517593c761ccf039221e41de380"
+  },
+  "H12_independent_verification.zip": {
+    "bytes": 3013239,
+    "sha256": "538d4af3e43c43f703853ba913b63da3024c4545433917151894bcfa1c7955ff"
+  },
+  "PEDIDO_ANALISE_ADVERSARIAL.md": {
+    "bytes": 5627,
+    "sha256": "4dd92438edb0fecb56eec35a2c49b850d89bd30e21831c5ebe4190d6eedc3af0"
+  },
+  "PARECER_EDITORIAL_ADVERSARIAL.md": {
+    "bytes": 5520,
+    "sha256": "afccdbd0ff95e0ee4f25e63ea27a55b9ab1c75e011722bb94e2ab4013c70e814"
+  },
+  "REVISAO_ADVERSARIAL.md": {
+    "bytes": 2515,
+    "sha256": "a45948692c405f0e28e072a019b4c2fddc722a4f3371ccb9f87c31e11ada2bf9"
+  },
+  "ANALISE_NOVIDADE_POLUJAN_TANG.md": {
+    "bytes": 4345,
+    "sha256": "4ca239b04b2c12df90a3c5d3e01ec092e8fd77c67a94193a9a7a228fff9fd345"
+  },
+  "LITERATURE_OVERLAP_AUDIT.json": {
+    "bytes": 2126,
+    "sha256": "7fb84822a85e8b54ed9ad6bf3e93531ce494f1000307b3adcf7d12e5ef516adc"
+  },
+  "REPLAY_VALIDATION.json": {
+    "bytes": 812,
+    "sha256": "a36d51267dd34570f40db3c2c7d024ca753f28bc77490fedb23e77f32add4953"
+  },
+  "FINAL_QUALITY_CHECKS.json": {
+    "bytes": 839,
+    "sha256": "6f86fe616ceccc9c0c1b4227d70b47ed5709b9b832950c90bc4496b7c19f5678"
+  },
+  "FORMAL_SOURCE_ARCHIVE_AUDIT.json": {
+    "bytes": 108086,
+    "sha256": "c0d584f9ec409d3c86afb2d43fc887ac7c536a2a604806204f88e1dd4f19771e"
+  },
+  "DEPOSIT_METADATA.json": {
+    "bytes": 1857,
+    "sha256": "ae05564179d9f24a454e5579e2eb0bb34a700fd0f73ab2bf2ae3417696f00e51"
+  },
+  "MAPA_PARA_AVALIADOR.md": {
+    "bytes": 3055,
+    "sha256": "cf165fe12aa0a13243243ffe1a18f0dcbacbdbae40b82c811bd60573ba6bb42a"
+  },
+  "ARTICLE_TRANSCRIPTION_AUDIT.json": {
+    "bytes": 932,
+    "sha256": "661051499e691edc79f9f7fe124d51be167e87638a9d1895b6659e614494c806"
+  },
+  "audit_article_transcription.py": {
+    "bytes": 6062,
+    "sha256": "b1ff1697150c5ba180c6f287469bba34addae7f7597213b8c106eb10948e9fb2"
+  },
+  "H12_final_kernel_records.zip": {
+    "bytes": 16584,
+    "sha256": "cee6da92687718399a9c2c923f8b5adf0f7fea1843e2cc203556e57ad794f5ad"
+  },
+  "FINAL_RECORDS_PACKAGE_AUDIT.json": {
+    "bytes": 398,
+    "sha256": "0cd1c73c37264e164a092e853d98bfba5b9eb11edc51e138e49800953fab6b46"
+  },
+  "H12_preprint.md": {
+    "bytes": 30816,
+    "sha256": "5e7f1733470a7b39dad6d50a67923dda4981b74e88f14b5720251a45860a41ea"
+  },
+  "REVIEWER_DELIVERY_TESTS.json": {
+    "bytes": 693,
+    "sha256": "834d7cf952eef14685cfd96fc45a24f43f2629c3efc16945fffbe4830fed12d7"
+  }
+}

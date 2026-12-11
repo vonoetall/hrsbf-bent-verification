@@ -1,0 +1,42 @@
+{
+  "status": "verified",
+  "eta_subspace_dimension": 7,
+  "eta_subspace_size": 128,
+  "antidiagonal_zero_polar_quotients": 32,
+  "diagonal_autocorrelation_quotients": 124,
+  "overlap": 28,
+  "antidiagonal_only": 4,
+  "diagonal_only": 96,
+  "combined_excluded": 128,
+  "unresolved": 0,
+  "antidiagonal_only_eta_hex": [
+    "0x0",
+    "0x2a8000",
+    "0x1000a2000",
+    "0x10020a000"
+  ],
+  "formerly_unresolved_now_antidiagonal": [
+    "0x2a8000",
+    "0x1000a2000",
+    "0x10020a000"
+  ],
+  "family_dimension_per_quotient": 120,
+  "directions_tested": [
+    "0x303",
+    "0xf0f",
+    "0x3333"
+  ],
+  "witness_type_counts": {
+    "r=0x303,d=4,A/2^16=4": 32,
+    "r=0x303,d=8,A/2^16=16": 24,
+    "r=0x3333,d=4,A/2^16=4": 16,
+    "r=0x3333,d=8,A/2^16=16": 8,
+    "r=0x3333,d=12,A/2^16=64": 8,
+    "r=0xf0f,d=4,A/2^16=4": 16,
+    "r=0xf0f,d=8,A/2^16=16": 16,
+    "r=0xf0f,d=12,A/2^16=64": 4
+  },
+  "identity": "AC_f((r,r)) = 2^16 * sum_{z in rad(B_r)} (-1)^{L_z(r)}",
+  "antidiagonal_condition": "B_J=0 implies q_J is affine; rotation invariance forces it constant. Direct ANF reduction verifies all 16 linear derivatives vanish on every such eta-fiber.",
+  "scope": "Closes all 128 quotient values in the 7-dimensional same-parity eta subspace. This still does not classify all 2^35 eta values and does not solve general n=32."
+}

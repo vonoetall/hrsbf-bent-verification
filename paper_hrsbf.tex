@@ -1,0 +1,225 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\title{Odd-Order Reduction and a Divisibility Obstruction for Cubic Homogeneous Rotation-Symmetric Bent Functions}
+\author{Author details to be completed}
+\date{Revised working manuscript --- October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a computer-assisted proof that no homogeneous rotation-symmetric Boolean function of degree three is bent in any positive even dimension not divisible by 32. For a quadratic Boolean function invariant under a linear automorphism of odd order, balance is equivalent to balance on the fixed subspace. Consequently, an invariant bent function of degree at most three restricts to a bent function on an even-dimensional fixed subspace. Writing $n=2^s m$ with $m$ odd reduces the problem to $t=2^s$ variables. The restricted function lies in the span of full-length cubic and quadratic monomial orbits and the total linear form. Exact enumeration excludes $t=2,4,8$. After removing the linear component by affine invariance of bentness, the 42 generators at $t=16$ define a binary code of length 4080. Verification of 124313 intersection conditions proves that this code is 16-divisible, so the corresponding truth-table weights are divisible by 256 and their zero-frequency Walsh coefficients are divisible by 512, contradicting bentness. An additional 12384 checks verify the stronger divisibility assertion with the linear generator included. We specify the finite verification and explain the limited obstruction to extending this particular divisibility argument to $t=32$.
+\end{abstract}
+\noindent\textbf{Keywords:} Boolean functions; bent functions; rotation symmetry; divisible codes; computer-assisted proof.
+
+\section{Scope and relation to earlier work}
+St\u{a}nic\u{a} and Maitra~\cite{stanica} conjectured that homogeneous rotation-symmetric bent functions of degree greater than two do not exist. Earlier partial results include those of Meng, Chen and Fu~\cite{meng}, Zhang and Gao~\cite{zhang}, and Cusick and Sanger~\cite{cusick}. In particular, Cusick and Sanger exclude odd homogeneous degree in dimensions $n=2p$ for odd primes $p$. Their stated result does not itself address arbitrary odd composite factors.
+
+Sun, Shi, Liu and Fu~\cite{sun} report further partial nonexistence results using short algebraic normal forms, derivatives and nonlinearity. The publisher's abstract and bibliographic record were checked for this revision, but the full text was not available. A theorem-by-theorem comparison remains necessary before asserting novelty relative to that paper. We therefore make no claim here that its scope is disjoint from, or strictly weaker than, the result proved below.
+
+The argument combines algebraic reductions with finite exact calculations. It is not a Lean-certified proof. The accompanying incomplete Lean draft is excluded from the evidentiary basis. The supplementary quartic exclusion in eight variables is a reproduction check, not a new quartic result. Nonhomogeneity must not be conflated with homogeneity: known rotation-symmetric bent constructions allow higher degrees~\cite{sutang}. A nonhomogeneous cubic bent function in dimension twelve is included as a positive control in the verifier.
+
+\section{Notation}
+Let $V_n=\F^n$. The algebraic normal form (ANF) of a Boolean function is its unique multilinear polynomial over $\F$. Homogeneity of degree three means that every nonzero ANF term has degree three. The zero function may be included in spans without affecting any nonexistence assertion.
+For $a\in V_n$, set $D_a f(x)=f(x+a)+f(x)$. Define
+\[
+ W_f(b)=\sum_{x\in V_n}(-1)^{f(x)+b\cdot x},\qquad
+ W_f(0)=2^n-2\wt(f).
+\]
+A function is balanced if $W_f(0)=0$, and bent if $|W_f(b)|=2^{n/2}$ for every $b$. Equivalently, every nonzero directional derivative is balanced~\cite{rothaus}. Indeed, the Fourier transform of the autocorrelation $A_f(a)=\sum_x(-1)^{D_af(x)}$ is $W_f(b)^2$. Thus constant squared Walsh magnitude is equivalent to $A_f(0)=2^n$ and $A_f(a)=0$ for $a\ne0$.
+
+Let $\sigma$ be cyclic rotation of the coordinates. Rotation symmetry means $f\circ\sigma=f$. Such functions are linear combinations of sums over distinct cyclic monomial orbits. All polynomial sums are in $\F$; exponential sums and weights are ordinary integers.
+
+\section{Odd-order reduction}
+\begin{lemma}\label{lem:reduction}
+Let $V$ be a finite-dimensional vector space over $\F$, and let $T\in\operatorname{GL}(V)$ satisfy $T^m=I$ for an odd positive integer $m$. If $q:V\to\F$ has degree at most two and $q\circ T=q$, then $q$ is balanced on $V$ if and only if $q|_U$ is balanced on $U=\Fix(T)$.
+\end{lemma}
+\begin{proof}
+Adding $q(0)$ preserves balance both on $V$ and on $U$, so assume $q(0)=0$. Its polar form
+\[B(x,y)=q(x+y)+q(x)+q(y)\]
+is alternating bilinear and $T$-invariant. Set $P=\sum_{j=0}^{m-1}T^j$. Then $TP=PT=P$, $Pu=u$ for $u\in U$, and $P^2=P$. Hence $V=U\oplus K$, where $K=\ker P$. For $u\in U$ and $k\in K$, invariance and oddness give
+\[B(u,k)=\sum_{j=0}^{m-1}B(u,T^jk)=B(u,Pk)=0.\]
+It follows that $q(u+k)=q(u)+q(k)$, and thus
+\[S_V(q)=S_U(q|_U)S_K(q|_K),\qquad S_E(h)=\sum_{x\in E}(-1)^{h(x)}.\]
+We show $S_K(q|_K)\ne0$. Put $R=\{z\in K:B(z,k)=0\text{ for all }k\in K\}$. Since $P$ commutes with $T$, $K$ is invariant under $T$ and $T^{-1}$. If $z\in R$ and $k\in K$, then $B(Tz,k)=B(z,T^{-1}k)=0$, so $R$ is $T$-invariant. On $R$, the function $q$ is linear. Therefore, for $z\in R$,
+\[q(z)=\sum_{j=0}^{m-1}q(T^jz)=q(Pz)=q(0)=0.\]
+Character orthogonality now gives
+\begin{align*}
+ S_K(q|_K)^2
+ &=\sum_{z\in K}(-1)^{q(z)}\sum_{x\in K}(-1)^{B(x,z)}\\
+ &=|K|\sum_{z\in R}(-1)^{q(z)}=|K||R|>0.
+\end{align*}
+The factorization proves the equivalence of balance.
+\end{proof}
+
+\begin{proposition}\label{prop:restriction}
+Under the hypotheses on $T$ above, let $f\circ T=f$, $\deg f\le3$, and suppose $f$ is bent. If $\dim U$ is even, then $f|_U$ is bent.
+\end{proposition}
+\begin{proof}
+For each $a\in U\setminus\{0\}$, $D_af$ is quadratic, balanced, and $T$-invariant: $Ta=a$ implies $D_af(Tx)=D_af(x)$. Lemma~\ref{lem:reduction} shows that $(D_af)|_U=D_a(f|_U)$ is balanced. Apply the derivative characterization of bentness.
+\end{proof}
+
+\section{The restricted orbit space}
+Write $n=tm$, where $t=2^s$, $s\ge1$, and $m$ is odd. The map $T=\sigma^t$ has order $m$, and its fixed subspace consists of repetitions of a block $y\in\F^t$. Under this identification $x_i=y_{i\bmod t}$.
+
+\begin{lemma}\label{lem:orbit}
+The restriction of any homogeneous cubic rotation-symmetric function belongs to the space $\mathcal F_t$ generated by all full-length cubic monomial orbit sums, the quadratic sums
+\[Q_d(y)=\sum_{i=0}^{t-1}y_i y_{i+d},\quad 1\le d<t/2,\]
+and $L(y)=\sum_{i=0}^{t-1}y_i$. Indices in these sums are modulo $t$.
+\end{lemma}
+\begin{proof}
+Consider a cubic monomial with a three-element index set. Its stabilizer $H\le C_n$ acts freely on that set, so $h=|H|$ divides three and $h\in\{1,3\}$. Since $h\mid n=tm$ and $\gcd(h,t)=1$, $h\mid m$. Its orbit length is $n/h=t(m/h)$, with $m/h$ odd. Upon restriction, its orbit sum is therefore the sum of $t$ cyclic translates of its reduced monomial.
+
+The reduced monomial has degree one, two or three, and no constant term. If its orbit length is $l\mid t$, its distinct translates occur $t/l$ times. When $l<t$, this multiplicity is even and the sum vanishes. All cubic monomial orbits in $t$ variables have length $t$, because their stabilizer divides both three and $t$. Quadratic orbits have length $t$ except for the antipodal orbit, of length $t/2$, which cancels. A degree-one reduction gives $L$. This proves containment in $\mathcal F_t$; surjectivity of the restriction map is not required.
+\end{proof}
+
+\begin{lemma}\label{lem:vanishing}
+Every $g\in\mathcal F_t$ vanishes on $A_t=\{y:y_{i+t/2}=y_i\}$.
+\end{lemma}
+\begin{proof}
+In a full orbit sum, pair the translate indexed by $i$ with that indexed by $i+t/2$. They evaluate equally on $A_t$ and cancel in characteristic two. The same pairing applies to the summands of $L$.
+\end{proof}
+
+
+\begin{lemma}[Removing the linear component]\label{lem:linear}
+For a Boolean function $h$ and an affine form $\ell(x)=a\cdot x+c$,
+\[W_{h+\ell}(b)=(-1)^c W_h(b+a).\]
+Consequently, $h+\ell$ is bent if and only if $h$ is bent.
+\end{lemma}
+\begin{proof}
+Substitute $h(x)+a\cdot x+c$ into the definition of the Walsh transform.
+The map $b\mapsto b+a$ permutes its frequencies and the constant factor
+does not change their absolute values.
+\end{proof}
+Define $\mathcal H_t$ to be the span of the full cubic and full quadratic
+orbit sums, without $L$. Since every $g\in\mathcal F_t$ is $h+\epsilon L$
+for $h\in\mathcal H_t$, excluding bent functions in $\mathcal H_t$ suffices.
+This observation is an application of standard affine invariance; no
+novelty is claimed for the identity itself.
+
+\section{Finite obstructions}
+For $t=2,4,8$, there are respectively 1, 3 and 11 generators of $\mathcal F_t$. Exact enumeration gives
+\[
+\begin{array}{c|c|c}
+t & |\mathcal F_t| & \text{zero-frequency Walsh values}\\\hline
+2&2&\{0,4\}\\
+4&8&\{-8,0,8,16\}\\
+8&2048&\text{all divisible by }32
+\end{array}
+\]
+None contains $\pm2^{t/2}$. The accompanying verifier enumerates all these functions, including zero, and checks the required exclusion.
+
+For $t=16$, there are $\binom{16}{3}/16=35$ cubic orbits and seven full quadratic orbits in $\mathcal H_{16}$. These 42 ANFs have disjoint nonempty monomial supports and are linearly independent. Any input orbit shorter than 16 has length dividing eight, hence lies in $A_{16}$. The remaining $2^{16}-2^8=65280$ inputs form 4080 full orbits. Evaluating on one representative from each defines codewords $w_1,\ldots,w_{42}\in\F^{4080}$ and a code $C$. By Lemma~\ref{lem:vanishing}, this evaluation is injective on $\mathcal H_{16}$, so $\dim C=42$, and
+\begin{equation}\label{eq:weights}
+\wt(g)=16\wt(c)\quad\text{for the codeword }c\text{ associated to }g.
+\end{equation}
+
+\begin{lemma}[Weight polarization]\label{lem:ward}
+For binary vectors $w_i$ and an index subset $I$,
+\[
+ \wt\Big(\sum_{i\in I}w_i\Big)=
+ \sum_{\varnothing\ne J\subseteq I}(-2)^{|J|-1}
+ \wt\Big(\prod_{j\in J}w_j\Big),
+\]
+where the product is coordinatewise. In particular, divisibility of each $k$-fold intersection weight by $2^{5-k}$ for $1\le k\le4$ implies that their binary span is 16-divisible.
+\end{lemma}
+\begin{proof}
+At a coordinate occupied by $r$ selected vectors, the right-hand contribution is
+$\sum_{k=1}^r\binom rk(-2)^{k-1}=(1-(-1)^r)/2$, precisely its contribution to the XOR weight. Sum over coordinates. Terms with $k\ge5$ are divisible by 16; the stated conditions handle the other terms. This is the weight polarization criterion in the divisible-code framework~\cite{ward}.
+\end{proof}
+
+The exact computation on the 42 generators has the following results:
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Intersection order & Subsets & Required divisor & Violations\\
+\midrule
+1&42&16&0\\
+2&861&8&0\\
+3&11480&4&0\\
+4&111930&2&0\\
+\midrule
+Total&124313&&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus $C$ is 16-divisible. Equation~\ref{eq:weights} implies $256\mid\wt(g)$ and $512\mid W_g(0)$. Since bentness in dimension 16 requires $|W_g(0)|=256$, no function in $\mathcal H_{16}$ is bent. Lemma~\ref{lem:linear} excludes bentness in $\mathcal F_{16}$ as well. The intersection table is the finite computational component of the proof; it is not inferred from random samples. The supplied verifier also checks the 12384 additional intersections involving $L$, for 136697 in total. Thus it additionally establishes $512\mid W_g(0)$ on all of $\mathcal F_{16}$, although this stronger assertion is unnecessary for the nonexistence proof.
+
+\section{Main result}
+\begin{theorem}
+For every positive even integer $n$ with $32\nmid n$, there is no homogeneous rotation-symmetric bent Boolean function of degree three in $n$ variables.
+\end{theorem}
+\begin{proof}
+Write $n=2^s m$ with $m$ odd. The assumptions give $s\in\{1,2,3,4\}$ and $t=2^s\in\{2,4,8,16\}$. A hypothetical such bent function is invariant under $T=\sigma^t$. Proposition~\ref{prop:restriction} makes its restriction bent on the even-dimensional fixed space $\F^t$. Lemma~\ref{lem:orbit} places that restriction in $\mathcal F_t$, contradicting the finite obstructions above.
+\end{proof}
+
+\section{Reproducibility and limits}
+The accompanying \texttt{verificador\_integrado.py} uses Python 3.10 or
+later and only its standard library. It performs exact integer arithmetic,
+with explicit exceptions on failed conditions; its checks remain active
+under Python optimization. Run \texttt{python verificador\_integrado.py}.
+The equivalent supplied notebook can run in Colab on a CPU. The supplied
+local logs are not represented as Colab or GPU execution logs.
+
+The program constructs both full truth tables of length 65536 and a second
+representation evaluated directly on 4080 input-orbit representatives.
+For every tested intersection it checks that the full weight is sixteen
+times the compressed weight, then tests divisibility. It checks dimension
+43 and antipodal vanishing, and records intersection counts and hashes.
+These are two representations inside one program, not two independently
+maintained implementations or a formal proof certificate.
+The general algebraic lemmas are proved in the text; finite folding
+tests for odd multipliers 1, 3 and 5 are supplemental controls only.
+
+Other stages provide a nonhomogeneous cubic bent positive control in
+dimension twelve, all 1024 homogeneous quartic RS functions in dimension
+eight (including zero), and spectral, avalanche and algebraic-immunity
+checks on the documented sixteen-variable example. These checks are
+supplementary; they do not establish new bibliographic records or a global
+nonlinearity optimum. The program also checks complete quadratic fibers
+in dimension 32, retaining linear terms as described in the audit notes.
+
+For $t=32$, the analogous space has 155 cubic, 15 quadratic and one linear generator. Consider
+\[H(x)=\sum_{i=0}^{31}x_i x_{i+1}x_{i+2}\quad\text{in }\F,\]
+with indices modulo 32. Define a $4\times4$ integer matrix indexed by pairs $(a,b)\in\F^2$ by $M_{(a,b),(b,c)}=(-1)^{abc}$ and all incompatible-transition entries zero. Closed walks give $W_H(0)=\operatorname{tr}(M^{32})=85032960$, so
+\[\wt(H)=2104967168,\qquad \wt(H)/32=65780224\equiv512\pmod{2048}.\]
+This refutes the proposed universal divisibility by 2048 of the compressed code weights in dimension 32. Such divisibility would have implied $2^{16}\mid\wt(g)$ and excluded the bent values $W_g(0)=\pm2^{16}$. The example does not refute the bent conjecture and does not preclude refined uses of divisible codes or other Walsh coefficients.
+
+A separate exact CPU computation studies the quotient parameter $\eta\in\F^{35}$ arising from the quadratic fibers $q_z(u)=f(u,u+z)$. For all $1+35+\binom{35}{2}=631$ quotient values of Hamming weight at most two, the associated affine family of dimension 120 is excluded. Earlier rank-14 fiber certificates eliminate 607 classes. The remaining 24 are excluded by diagonal autocorrelation witnesses: for a suitable nonzero $r$, the identity
+\[
+ A_f((r,r))=2^{16}\sum_{z\in\operatorname{rad} B_r}(-1)^{L_z(r)}
+\]
+has a value fixed by $\eta$ alone and nonzero for every lift $c$ with that quotient. Sixteen of the 24 classes have $\dim\operatorname{rad} B_r=4$ and six ones among the 16 values $L_z(r)$, instead of the eight required for zero autocorrelation; the other eight have radical dimension eight and 120 ones among 256, instead of 128. The independent script \texttt{avanco\_t32/verificar\_derivadas\_diagonais.py} recomputes these witnesses directly from the 155 original cubic orbit coordinates. This closes the weight-at-most-two quotient recut only; it does not classify all $2^{35}$ quotient values and does not solve the full $n=32$ case.
+
+The same diagonal-autocorrelation mechanism extends to the seven-dimensional quotient subspace generated by the cubic $C_{16}$ orbit classes whose representatives have all indices of one parity. There are 128 quotient values in this subspace. Exact computation gives 32 values with $B_J=0$ for the antidiagonal direction $J=(1,\ldots,1)$, hence constant antidiagonal fibers, and 124 values with a constant nonzero diagonal-autocorrelation witness among three explicit directions. The two sets overlap in 28 values, so their union is the entire set of 128 quotient values.
+
+A further exact CPU search and exhaustive verification produces an explicit 18-dimensional coordinate subspace $H\le\F^{35}$. For every one of its $2^{18}=262144$ quotient values, either the antidiagonal obstruction applies or one of the seven directions
+\[
+0101,\;0505,\;0303,\;0F0F,\;3333,\;1111,\;5555
+\]
+(in hexadecimal notation) yields a diagonal autocorrelation that is constant and nonzero on the full affine fiber $\eta^{-1}(h)$. Since $\dim\ker\eta=120$, the preimage of $H$ has dimension $138$ in the original 155-dimensional coefficient space. Hence all $2^{138}-1$ nonzero cubic functions in that subspace are excluded from bentness.
+
+The same seven directions continue to work after adjoining three further quotient coordinates corresponding to the $C_{16}$ cubic orbit representatives $012$, $015$ and $016$. This gives an explicit $21$-dimensional quotient subspace. An exact enumeration of all $2^{21}=2097152$ quotient values finds no survivor: $32768$ are first excluded by the antidiagonal obstruction, and the remaining first-witness counts across the seven diagonal directions are $892160, 525176, 306648, 157992, 155024, 19352,$ and $8032$, respectively. Since $\dim\ker\eta=120$, the preimage of this subspace has dimension $141$, excluding all $2^{141}-1$ nonzero cubic functions in it.
+
+Adjoining the further coordinate represented by $018$ yields an explicit $22$-dimensional quotient subspace. The new coset over the verified $21$-dimensional subspace contains $2^{21}=2097152$ quotient values and was checked exactly in eight independent contiguous blocks of $262144$ cases. No failure occurred. Hence the full $2^{22}=4194304$ quotient values are excluded. The consolidated first-witness counts are $65536$ antidiagonal, followed by $1884208, 1017336, 585388, 297134, 290956, 37082,$ and $16664$ for the seven diagonal directions above. Its preimage in the original coefficient space has dimension $142$, so all $2^{142}-1$ nonzero cubic functions in that subspace are excluded. The verifier \texttt{avanco\_t32/verificar\_subespaco\_eta\_dim22.py} contains these counts as exact regression checks. No maximality of dimension 22 is claimed, and the full $n=32$ case is still open.
+
+For degrees at least four, derivatives need not be quadratic, so Lemma~\ref{lem:reduction} no longer provides a general restriction theorem by the same argument. No construction of quantum codes, bounds on algebraic immunity or vectorial differential uniformity, or applications to periodic sequence correlation are established here. Those would require separate statements and proofs.
+
+\begin{thebibliography}{10}
+\bibitem{stanica} P.~St\u{a}nic\u{a} and S.~Maitra, Rotation symmetric Boolean functions---count and cryptographic properties, \emph{Discrete Applied Mathematics} 156(10) (2008), 1567--1580. \href{https://doi.org/10.1016/j.dam.2007.04.029}{doi:10.1016/j.dam.2007.04.029}.
+\bibitem{meng} Q.~Meng, L.~Chen and F.-W.~Fu, On homogeneous rotation symmetric bent functions, \emph{Discrete Applied Mathematics} 158(10) (2010), 1111--1117. \href{https://doi.org/10.1016/j.dam.2010.02.009}{doi:10.1016/j.dam.2010.02.009}.
+\bibitem{zhang} X.~Zhang and G.~Gao, On the conjecture about the nonexistence of rotation symmetric bent functions (2013). \href{https://arxiv.org/abs/1303.2282}{arXiv:1303.2282}.
+\bibitem{cusick} T.~W.~Cusick and E.~M.~Sanger, Rotation symmetric bent Boolean functions for $n=2p$ (2017). \href{https://arxiv.org/abs/1708.09313}{arXiv:1708.09313}.
+\bibitem{sun} L.~Sun, Z.~Shi, J.~Liu and F.-W.~Fu, On the conjecture about the nonexistence of homogeneous rotation symmetric bent functions, \emph{Designs, Codes and Cryptography} 94, article 93 (2026). \href{https://doi.org/10.1007/s10623-026-01848-4}{doi:10.1007/s10623-026-01848-4}.
+\bibitem{rothaus} O.~S.~Rothaus, On ``bent'' functions, \emph{Journal of Combinatorial Theory, Series A} 20(3) (1976), 300--305. \href{https://doi.org/10.1016/0097-3165(76)90024-8}{doi:10.1016/0097-3165(76)90024-8}.
+\bibitem{ward} H.~N.~Ward, Weight polarization and divisibility, \emph{Discrete Mathematics} 83(2--3) (1990), 315--326. \href{https://doi.org/10.1016/0012-365X(90)90015-A}{doi:10.1016/0012-365X(90)90015-A}.
+\bibitem{sutang} S.~Su and X.~Tang, On the Systematic Constructions of Rotation Symmetric Bent Functions with Any Possible Algebraic Degrees, IACR ePrint 2015/451. \href{https://eprint.iacr.org/2015/451.pdf}{Preprint consulted}.
+\end{thebibliography}
+\end{document}
